@@ -1,5 +1,4 @@
-# Push your Django App to Heroku
-Mohsin Mahmood edited this page on May 22, 2019
+
 
 **Heroku** is a cloud application platform, it is a **PaaS (Platform-as-a-service)** service. It allows you to deploy your web application from your localhost to cloud so that your application could be commercialized and could get production ready.
 
